@@ -7,11 +7,3 @@
 
 This repository contains 50 beginner-level Python programs for Assignment 1.  
 Each question is saved in a separate file named `Q01.py` through `Q50.py`.
-
-Run a program using:
-
-```bash
-python Q01.py
-```
-
-Some file-handling programs in Assignment 5 use `sample.txt` or other files. Create the required text file in the same folder before running those programs.
